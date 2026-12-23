@@ -61,15 +61,20 @@
     </section>
     <section id="projects" class="section">
       <h2><small>01 /</small> <span data-en="Projects">Projets</span><i>.</i></h2>
-      <div id="works"></div>
-      <template id="project">
-        <article>
-          <div class="preview"><img loading="lazy" alt=""></div>
-          <div><div class="mono tags"></div><h3></h3><p></p>
-            <a class="textlink" target="_blank" rel="noopener"><span></span><svg><use href="#arrow"/></svg></a>
+      <article id="works">
+        <div>
+          <div class="album" role="group" aria-label="Choisir un projet" data-en-label="Choose a project"></div>
+          <div class="controls">
+            <button id="prev" aria-label="Projet précédent" data-en-label="Previous project">←</button>
+            <span class="mono" id="counter"></span>
+            <button id="next" aria-label="Projet suivant" data-en-label="Next project">→</button>
           </div>
-        </article>
-      </template>
+        </div>
+        <div aria-live="polite">
+          <div class="mono tags"></div><h3></h3><p></p>
+          <a class="textlink" target="_blank" rel="noopener"><span></span><svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
     </section>
     <section id="experience" class="section">
       <h2><small>02 /</small> <span data-en="Experience">Expériences</span><i>.</i></h2>

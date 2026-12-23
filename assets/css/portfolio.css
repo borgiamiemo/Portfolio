@@ -57,9 +57,6 @@ h2 {font-size:clamp(54px,6vw,90px);margin-bottom:48px;line-height:1}
 small {vertical-align:top;display:inline-block;margin-top:.85em;letter-spacing:0}
 i {font-style:normal}
 article,.bio {display:grid;grid-template-columns:52% 1fr;gap:6%;align-items:center}
-article+article {margin-top:60px}
-.preview {background:var(--wash);padding:10% 7%;border-radius:20px}
-.preview img {width:100%;display:block;box-shadow:0 12px 26px #14214022;border-radius:6px}
 h3 {font-size:clamp(32px,3.3vw,52px);letter-spacing:-.052em;line-height:1.07}
 .tags {margin-bottom:18px}
 .textlink {gap:8px;width:fit-content;font-weight:500;border-bottom:1px solid;padding:5px 0}
@@ -116,3 +113,21 @@ footer {border-top:1px solid var(--line);border-bottom:none}
   :root {scroll-behavior:auto}
   .pill {transition:none}
 }
+
+.album {display:grid;place-items:center;isolation:isolate;aspect-ratio:1.75;container-type:inline-size;touch-action:pan-y}
+.cover {grid-area:1/1;width:60%;aspect-ratio:1.46;display:grid;place-items:center;align-content:center;gap:2cqw;border-radius:3cqw;box-shadow:0 2cqw 4cqw #14214026;transform:translate(var(--x),var(--y)) rotate(var(--tilt)) scale(var(--scale));transition:transform .55s ease;overflow:hidden}
+.cover[aria-current=false]:hover {filter:brightness(1.09)}
+.cover:focus-visible {outline:3px solid var(--blue);outline-offset:4px;z-index:110!important}
+.cover strong {font-size:7cqw;letter-spacing:-.06em}
+.excipient,.excipient:hover {background:radial-gradient(circle at 20% 20%,#e0f9cb,transparent 58%),#a5dbbb;color:#124334}
+.excipient i {width:23cqw;height:10cqw;background:linear-gradient(90deg,#ff804c 50%,#fff5dc 50%);border-radius:8cqw;transform:rotate(-30deg);box-shadow:inset 0 -2cqw 2cqw #983d2526,inset 0 1cqw 1cqw #fff6,0 2cqw 3cqw #183f3126;margin:4cqw}
+.fitness,.fitness:hover {background:radial-gradient(#ffffff25 1px,transparent 1px) center/3cqw 3cqw,#24255b;color:#ffb28b}
+.fitness strong {font-size:11cqw}
+.fitness span {font:4cqw monospace;color:white}
+.fitness small {font-size:2cqw;color:#fff}
+.vaccine {background:#a9c8fc;padding:3cqw}
+.vaccine img {width:100%;border-radius:1cqw;pointer-events:none}
+.controls {display:flex;justify-content:center;align-items:center;gap:20px}
+.controls button {border:1px solid var(--line);border-radius:50%;width:44px;height:44px;font-size:22px}
+.controls button:hover {border-color:var(--blue)}
+@media(prefers-reduced-motion:reduce){.cover {transition:none}}
