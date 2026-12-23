@@ -32,10 +32,12 @@ a:hover,button:hover {color:var(--blue)}
 .status {gap:12px}
 .status:before {content:'';background:var(--green);width:8px;height:8px;border-radius:50%;box-shadow:0 0 0 5px color-mix(in srgb,var(--green) 12%,transparent);margin-left:5px}
 h1,h2,h3 {font-weight:600;letter-spacing:-.052em;margin:0}
-h1 {font-size:min(7.05vw,109px);line-height:.98;margin:30px 0 24px}
+h1 {font-size:min(7.05vw,109px);line-height:.98;margin:0 0 20px}
 em {font:italic 1.03em/.9 Georgia,'Times New Roman',serif;letter-spacing:-.052em}
 p {color:var(--sub);font-size:clamp(17px,1.35vw,21px);line-height:1.55;letter-spacing:-.016em}
-.intro p {max-width:min(91%,510px);margin:0 0 34px}
+.intro p {max-width:95%;margin:0 0 28px;text-wrap:balance}
+.roles {display:grid;grid-template-columns:repeat(2,max-content);gap:10px clamp(16px,3vw,48px);list-style:none;padding:0;margin:14px 0 32px;font-size:clamp(16px,1.55vw,24px);font-weight:500;letter-spacing:-.025em}
+.roles li::before {content:'';display:inline-block;width:.4em;height:.4em;background:var(--blue);border-radius:50%;margin:0 .55em .13em 0}
 .actions {gap:14px;flex-wrap:wrap}
 .pill {border:1px solid var(--ink);border-radius:40px;gap:16px;padding:0 23px;height:52px;transition:transform .2s}
 .primary {background:var(--blue);color:var(--bg);border-color:transparent}
@@ -94,7 +96,8 @@ footer {border-top:1px solid var(--line);border-bottom:none}
   .brand {font-size:32px}
   .hero,article,.bio {grid-template-columns:100%;gap:30px}
   .hero {padding:44px 0 32px}
-  h1 {font-size:13.5vw;margin:22px 0 18px}
+  h1 {font-size:13.5vw;margin:0 0 18px}
+  .roles {font-size:clamp(15px,4.6vw,20px);margin-bottom:24px}
   .intro p {max-width:100%;margin-bottom:22px}
   .actions {font-size:14px;gap:10px}
   .play {width:min(100%,480px);margin:auto}
