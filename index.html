@@ -1,259 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-  <head>
-    <!-- Metadata of the Webpage -->
-    <!-- Character-set Metadata -->
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <!-- Viewport Metadata -->
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Description Metadata-->
-    <meta name="description" content="Portfolio Website" />
-    <!-- Author Metadata -->
-    <meta name="author" content="Martinien Borgia Miemo" />
-    <!-- Keyword Metadata -->
-    <meta
-      name="keywords"
-      content="Borgia Miemo, Martinien Miemo, borgiamiemo,
-        Borgia Miemo univ-lille, Miemo, miemo, Borgia Miemo website"
-    />
-    <!-- Webpage Logo -->
-    <link rel="shortcut icon" href="./assets/img/icon.ico" />
-    <!-- Webpage Title -->
-    <title>Martinien Borgia Miemo</title>
-
-    <!-- Import CSS: Main Stylesheet -->
-    <link rel="stylesheet" href="./assets/css/main.css" />
-  </head>
-
-  <body>
-    <div id="particles-js">
-      <div class="header">
-        <h1>
-          <span class="site-title">MARTINIEN BORGIA MIEMO</span>
-          <span class="site-description">STUDENT IN HEALTH DATA SCIENCE</span>
-        </h1>
-        <div class="header-icons">
-          <a aria-label="My LinkedIn Profile" target="_blank" href="https://www.linkedin.com/in/martinien-borgia-miemo-715b73233/">
-            <i class="icon fa fa-linkedin" aria-hidden="true"></i>
-          </a>
-          <a aria-label="My Github Profile" target="_blank" href="https://github.com/borgiamiemo">
-            <i class="icon fa fa-github-alt" aria-hidden="true"></i>
-          </a>
-          <a aria-label="My Résumé" target="_blank" href="./assets/CV Pro MIEMO.pdf" download="CV Pro MIEMO.pdf">
-            <i class="icon fa fa fa-file-pdf-o" aria-hidden="true"></i>
-          </a>
-          <a aria-label="Send Email" href="mailto:martinienborgia.miemo.etu@univ-lille.fr" target="_blank"
-            ><i class="icon fa fa-envelope"></i
-          ></a>
-        </div>
-        <div class="header-links">
-          <a class="link" href="#about" data-scroll>About Me</a>
-          <a class="link" href="#projects" data-scroll>Projects</a>
-        </div>
-      </div>
-      <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Martinien Borgia Miemo">
+  <meta name="description" content="Martinien Borgia Miemo, diplômé en science des données de santé. Projets en data science, analyse et visualisation de données.">
+  <title>Martinien Borgia Miemo — Data Science</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script defer src="assets/js/projects.js"></script>
+  <script defer src="assets/js/portfolio.js"></script>
+  <script defer src="assets/js/snake.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#top" aria-label="Martinien Borgia Miemo">mbm<span>.</span></a>
+    <nav>
+      <a href="#projects" data-en="Projects">Projets</a>
+      <a href="#about" data-en="About">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="settings">
+      <button id="lang" aria-label="Switch to English" data-en-label="Passer en français"><b>FR</b> / <b>EN</b></button>
+      <button id="theme" aria-label="Mode sombre" data-en-label="Dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path class="moon" d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg>
+      </button>
     </div>
-
-    <!-- About Section -->
-    <section id="about">
-      <!-- User Introduction-->
-      <div class="user-details">
-        <h1>My Story</h1>
-        <picture>
-          <source
-            type="image/webp"
-            srcset="./assets/img/webp/Professional-Picture.webp"
-            alt="Professional Me"
-            width="20%"
-            style="border-radius: 50%"
-          />
-          <img
-            src="./assets/img/jpg/Professional-Picture.jpg"
-            alt="Professional Me"
-            width="20%"
-            style="border-radius: 50%"
-          />
-        </picture>
-        <p>
-          Passionate about public health and epidemiology, I have always been fascinated by how data can shed light on health issues and enhance disease prevention. This passion led me to pursue a Master's degree in Health Data Science after earning my Bachelor's degree in Public Health and Health Organization Management. Through this Master's program, I am exploring the most innovative tools for data analysis and management, as well as advancements in artificial intelligence. My goal is to leverage these skills to serve public health and epidemiology by developing data-driven, preventive solutions that identify and mitigate health risks.
-        </p>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="intro">
+        <div class="status mono" data-en="Available for work">Disponible pour un poste</div>
+        <h1>Martinien<br>Borgia <em>Miemo.</em></h1>
+        <p data-en="I hold a master’s in Health Data Science and I’m looking for a role as a Data Scientist, Data Analyst or Data Engineer.">Diplômé d’un master en science des données de santé, je recherche un poste de Data Scientist, Data Analyst ou Data Engineer.</p>
+        <div class="actions">
+          <a class="pill primary" href="#projects"><span data-en="View my projects">Voir mes projets</span><svg><use href="#down"/></svg></a>
+          <a class="pill" href="assets/CV%20Pro%20MIEMO.pdf" download><span data-en="My CV">Mon CV</span><svg><use href="#download"/></svg></a>
+        </div>
       </div>
-
-      <!-- User Specifics -->
-      <div class="user">
-        <!-- Technology Stack #1: Languages -->
-
-          <div class="tech">
-            <h2>Languages</h2>
-            <i class="devicon-python-plain colored"></i>
-            <img src="https://www.r-project.org/Rlogo.png" alt="R Logo" style="width:50px; height:auto;">
-            <i class="devicon-mysql-plain-wordmark colored"></i>
-          <p>My favorite Languages for data management and analysis are R, SQL, and Python. R is particularly useful for advanced statistical analyses and data visualization, SQL allows me to efficiently handle complex databases, and Python, with its extensive libraries, is essential for artificial intelligence and Data Science projects.
-          
-
-        <!-- Technology Stack #4: Tools -->
-        <div class="tech">
-          <h2>Tools</h2>
-          <i class="devicon-git-plain-wordmark colored"></i>
-          <i class="devicon-visualstudio-plain colored"></i>
-          <i class="devicon-github-plain-wordmark colored"></i>
-          <p>My favorite tools for version control, code editing, and container orchestration.</p>
+      <div class="play">
+        <button id="game" aria-describedby="hint" aria-label="Nourrir le serpent" data-en-label="Feed the snake"><canvas width="600" height="480" aria-hidden="true"></canvas></button>
+        <div class="legend">
+          <span id="hint" data-en="Click to feed the snake">Clique pour nourrir le serpent</span>
+          <output aria-live="polite"><span data-en="Score">Score</span> <b id="score">00</b></output>
+          <button id="pause" aria-label="Pause" data-en-label="Pause" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="bars" d="M8 5v14m8-14v14"/><path class="start" d="m7 4 12 8-12 8Z"/></svg></button>
         </div>
       </div>
     </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-      <div class="user-details">
-        <h1>Featured Projects</h1>
-      </div>
-
-      <!-- User Project #1: Personal Résumé Website -->
-      <div class="user-projects">
-        <div class="images-right">
-          <picture>
-            <source type="image/webp" srcset="./assets/img/webp/immunization_surveillance.webp" alt="Personal Website" />
-            <img alt="Immunization Surveillance" src="C:/Users/Miemo Borgia/Git/Portfolio/assets/img/jpg/immunization_surveillance.jpg" />
-          </picture>
-        </div>
-        <div class="contents" style="text-align: center">
-          <h3>Immunization Surveillance</h3>
-          <div>
-            <img
-              height="32"
-              width="32"
-              src= "https://www.r-project.org/Rlogo.png" alt="R Logo" style="width:50px; height:auto;"
-              style="filter: invert(73%) sepia(74%) saturate(1552%) hue-rotate(169deg) brightness(109%) contrast(97%)"
-            />
-            &nbsp;
-            <!--<img
-              height="32"
-              width="32"
-              src="https://unpkg.com/simple-icons@3.4.0/icons/bootstrap.svg"
-              style="filter: invert(24%) sepia(14%) saturate(2270%) hue-rotate(222deg) brightness(102%) contrast(90%)"
-            />
-            &nbsp; -->
-            <img height="32" width="32" src="https://unpkg.com/simple-icons@3.4.0/icons/github.svg" />
+    <section id="projects" class="section">
+      <h2><small>01 /</small> <span data-en="Projects">Projets</span><i>.</i></h2>
+      <div id="works"></div>
+      <template id="project">
+        <article>
+          <div class="preview"><img loading="lazy" alt=""></div>
+          <div><div class="mono tags"></div><h3></h3><p></p>
+            <a class="textlink" target="_blank" rel="noopener"><span></span><svg><use href="#arrow"/></svg></a>
           </div>
-          <p style="text-align: justify">
-          The Immunization Surveillance Dashboard is an interactive web application built with R Shiny, developed in collaboration with colleagues, that visualizes global vaccination coverage data from WHO and UNICEF (WUENIC - WHO and UNICEF Estimates of National Immunization Coverage). This tool enables users to explore vaccination rates across different countries, years, and vaccine types through an intuitive interface, showcasing the power of teamwork and collective problem-solving in creating impactful solutions.
-          </p>
-          <a class="project-link" target="_blank" href="https://nl79p3-bete-ga0lle.shinyapps.io/immunization_surveillance/">Check it out!</a>
+        </article>
+      </template>
+    </section>
+    <section id="about" class="section">
+      <h2><small>02 /</small> <span data-en="About">À propos</span><i>.</i></h2>
+      <div class="bio">
+        <img loading="lazy" src="assets/img/webp/Professional-Picture.webp" alt="Martinien Borgia Miemo">
+        <div>
+          <h3 data-en="From public health to data science">De la santé publique à la data science</h3>
+          <p data-en="I started out in public health and healthcare management. Epidemiology made me want to dig into the data myself. I went on to complete a master’s in Health Data Science.">J’ai commencé par une licence en santé publique et gestion des organisations de santé. L’épidémiologie m’a donné envie d’explorer moi-même les données. J’ai poursuivi dans cette voie et obtenu mon master en science des données de santé.</p>
+          <p data-en="I use SQL to query databases, Python to prepare data and R to run statistical analyses and build interactive visualizations.">J’utilise SQL pour interroger les bases de données, Python pour préparer les données et R pour les analyses statistiques et les visualisations interactives.</p>
         </div>
       </div>
-
-      <!-- User Project #2: Summer 2020 Project -->
-      <!--<div class="user-projects">
-        <div class="images-left">
-          <picture>
-            <source type="image/webp" srcset="./assets/img/webp/Perpetual-Crusades.webp" alt="Perpetual Crusades" />
-            <img alt="Perpetual Crusades" src="./assets/img/jpg/Perpetual-Crusades.jpg" />
-          </picture>
-        </div>
-        <div class="contents-right" style="text-align: center">
-          <h3>Perpetual Crusades</h3>
-          <img
-            height="32"
-            width="32"
-            src="https://unpkg.com/simple-icons@3.4.0/icons/react.svg"
-            style="filter: invert(73%) sepia(74%) saturate(1552%) hue-rotate(169deg) brightness(109%) contrast(97%)"
-          />
-          &nbsp;
-          <img
-            height="32"
-            width="32"
-            src="https://unpkg.com/simple-icons@3.4.0/icons/css3.svg"
-            style="filter: invert(33%) sepia(29%) saturate(3844%) hue-rotate(184deg) brightness(90%) contrast(84%)"
-          />
-          &nbsp;
-          <img height="32" width="32" src="https://unpkg.com/simple-icons@3.4.0/icons/github.svg" />
-          <p style="text-align: justify">
-            I created a two-player online dice-based board game with a theme loosely set around Dungeons & Dragons. It
-            was developed as a submission for Penn Apps XXI, using ReactJS and CSS Grid Layouts for design and hosted on
-            GitHub Pages.
-          </p>
-          <a class="project-link" target="_blank" href="https://github.com/AVS1508/Summer-2020-Project"
-            >Check it out!</a
-          >
-        </div>
-      </div>  -->
-
-      <!-- User Project #3: COVID-19 Tracker App 
-      <div class="user-projects">
-        <div class="images-right">
-          <picture>
-            <source type="image/webp" srcset="./assets/img/webp/COVID19-Tracker-App.webp" alt="COVID-19 Tracker App" />
-            <img alt="COVID-19 Tracker App" src="./assets/img/jpg/COVID19-Tracker-App.jpg" />
-          </picture>
-        </div>
-        <div class="contents" style="text-align: center">
-          <h3>COVID-19 Tracker App</h3>
-          <div>
-            <img
-              height="32"
-              width="32"
-              src="https://unpkg.com/simple-icons@3.4.0/icons/javascript.svg"
-              style="filter: invert(96%) sepia(47%) saturate(4151%) hue-rotate(338deg) brightness(100%) contrast(95%)"
-            />
-          </div>
-          <p style="text-align: justify">
-            I created a web application for tracking the spread of COVID-19. Using Johns Hopkins University Center For
-            Systems Science and Engineering API, the website processes the COVID-19 data to create statistical
-            projections through graphs and charts.
-          </p>
-          <a class="project-link" target="_blank" href="https://www.adityavsingh.com/covid19-tracker-app">
-            Check it out!
-          </a>
-        </div>
-      </div>  -->
-
-      <!-- Use Project #4: Valuto: Account Management System 
-      <div class="user-projects">
-        <div class="images-left">
-          <picture>
-            <source
-              type="image/webp"
-              srcset="./assets/img/webp/Valuto-Account-Management.webp"
-              alt="Valuto: Account Management System"
-            />
-            <img alt="Valuto: Account Management System" src="./assets/img/jpg/Valuto-Account-Management.jpg" />
-          </picture>
-        </div>
-        <div class="contents-right" style="text-align: center">
-          <h3>Valuto: Account Management System</h3>
-          <div>
-            <img
-              height="32"
-              width="32"
-              src="https://unpkg.com/simple-icons@3.4.0/icons/cplusplus.svg"
-              style="filter: invert(22%) sepia(77%) saturate(1486%) hue-rotate(183deg) brightness(101%) contrast(103%)"
-            />
-          </div>
-          <p style="text-align: justify">
-            I developed a CLI system for accounting management and financial statement maintenance. The purpose of the
-            system is to maintain a record of the funds received, used, disseminated and donated by an organization.
-            Details of transactions and maintenance of a budget and tallying of current balance/inventory in cash/kind
-            is incorporated in this system.
-          </p>
-          <a class="project-link" target="_blank" href="https://github.com/AVS1508/Valuto-Account-Management-System">
-            Check it out!
-          </a>
-        </div>
+    </section>
+    <section id="contact" class="section">
+      <h2><small>03 /</small> <span>Contact</span><i>.</i></h2>
+      <div class="actions">
+        <a class="pill primary" href="mailto:martinienborgia.miemo.etu@univ-lille.fr"><span data-en="Email me">M’écrire</span><svg><use href="#arrow"/></svg></a>
+        <a class="textlink" href="https://www.linkedin.com/in/martinien-borgia-miemo-715b73233/">LinkedIn <svg><use href="#arrow"/></svg></a>
+        <a class="textlink" href="https://github.com/borgiamiemo">GitHub <svg><use href="#arrow"/></svg></a>
       </div>
-    </section>  -->
-
-    <footer class="footer">
-      <p>&copy; Martinien Borgia MIEMO, 2024</p>
-    </footer>  
-
-    <!-- Import JS: Particles Theme -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <!-- Import JS: Sweet Scroll -->
-    <script src="./assets/js/sweet-scroll.min.js"></script>
-    <!-- Import JS: Google Analytics -->
-    <script src="./assets/js/google-analytics.js"></script>
-    <!-- Import JS: Main Script -->
-    <script src="./assets/js/main.js"></script>
-  </body>
+    </section>
+  </main>
+  <footer>© Martinien Borgia Miemo <a href="#top"><span data-en="Back to top">Haut de page</span> ↑</a></footer>
+</body>
 </html>

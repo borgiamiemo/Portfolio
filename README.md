@@ -1,12 +1,16 @@
-# <a href="https://people.umass.edu/avsingh" target="_blank">My Alternate Portfolio Website</a>
+# Martinien Borgia Miemo · Portfolio
 
-[![Repository Status](https://img.shields.io/badge/Repository%20Status-Maintained-dark%20green.svg)](https://github.com/AVS1508/My-Alternate-Portfolio-Website/)
-[![Website Status](https://img.shields.io/badge/Website%20Status-Online-green)](https://people.umass.edu/avsingh)
-[![Author](https://img.shields.io/badge/Author-Aditya%20Vikram%20Singh-blue.svg)](https://www.linkedin.com/in/AVS1508/)
-[![Latest Release](https://img.shields.io/badge/Latest%20Release-13%20June%202021-yellow.svg)](https://github.com/AVS1508/My-Alternate-Portfolio-Website/commit/master)
+Site statique bilingue en HTML, CSS et JavaScript. Ouvrir `index.html` dans un navigateur pour consulter la version locale. Aucune compilation nécessaire.
 
- <p align="justify">This website serves as an online portfolio to showcase my web presence, résumé, story, & featured projects with a Particle.js aligned theme. It was generated using using Jekyll, Sass, and Gulp.js.</p>
+## Ajouter un projet
 
-![My Alternate Portfolio Website](https://raw.githubusercontent.com/AVS1508/My-Alternate-Portfolio-Website/master/My-Alternate-Portfolio-Website.jpg)
+Dans `assets/js/projects.js`, dupliquer un objet du tableau `projects` et séparer les objets par une virgule. Renseigner l’image, le lien, les outils et les deux versions du texte (`fr` et `en`). Les projets apparaissent dans l’ordre du tableau.
 
-Please hit me up at avsingh@umass.edu if you have any feedback or ideas for the website. Leave a :star: &nbsp;if you like it!
+## Modifier le site
+
+- Le contenu français et les attributs anglais se trouvent dans `index.html`.
+- Les couleurs, les polices et les règles mobiles sont dans `assets/css/portfolio.css`.
+- `assets/js/portfolio.js` gère les préférences et la liste des projets.
+- `assets/js/snake.js` dessine le serpent. Un clic, un toucher ou la touche Entrée sur le jeu permet de le nourrir.
+
+Avant mise en ligne, vérifier le CV, le lien de contact et l’URL de déploiement dans `sitemap.xml`.
