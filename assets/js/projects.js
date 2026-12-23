@@ -1,4 +1,4 @@
-const projects = [
+window.portfolioProjects = [
   {
     cover: 'excipient',
     url: 'https://abd2k27.github.io/Excipedia/',

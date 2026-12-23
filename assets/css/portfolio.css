@@ -114,6 +114,8 @@ footer {border-top:1px solid var(--line);border-bottom:none}
   .pill {transition:none}
 }
 
+#projects [hidden] {display:none}
+#project-links {gap:24px}
 .album {display:grid;place-items:center;isolation:isolate;aspect-ratio:1.75;container-type:inline-size;touch-action:pan-y}
 .cover {grid-area:1/1;width:60%;aspect-ratio:1.46;display:grid;place-items:center;align-content:center;gap:2cqw;border-radius:3cqw;box-shadow:0 2cqw 4cqw #14214026;transform:translate(var(--x),var(--y)) rotate(var(--tilt)) scale(var(--scale));transition:transform .55s ease;overflow:hidden}
 .cover[aria-current=false]:hover {filter:brightness(1.09)}
