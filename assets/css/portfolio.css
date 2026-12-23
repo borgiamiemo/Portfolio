@@ -63,7 +63,7 @@ h3 {font-size:clamp(32px,3.3vw,52px);letter-spacing:-.052em;line-height:1.07}
 .textlink {gap:8px;width:fit-content;font-weight:500;border-bottom:1px solid;padding:5px 0}
 .textlink:hover {color:var(--ink)}
 .bio {grid-template-columns:30% 1fr}
-.bio img {width:100%;max-height:430px;object-fit:cover;object-position:50% 30%;border-radius:20px}
+.bio img {width:100%;height:auto;max-height:430px;object-fit:cover;object-position:center top;border-radius:20px}
 .bio p {max-width:680px}
 #contact .actions {gap:28px}
 footer {border-top:1px solid var(--line);border-bottom:none}
