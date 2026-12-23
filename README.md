@@ -1,4 +1,6 @@
-# Martinien Borgia Miemo · Portfolio
+# [Martinien Borgia Miemo · Portfolio](https://borgiamiemo.github.io/Portfolio/)
+
+**[Voir le portfolio en ligne ↗](https://borgiamiemo.github.io/Portfolio/)** · [Expériences](https://borgiamiemo.github.io/Portfolio/#experience) · [Projets](https://borgiamiemo.github.io/Portfolio/#projects)
 
 Site statique bilingue en HTML, CSS et JavaScript. Ouvrir `index.html` dans un navigateur pour consulter la version locale. Aucune compilation nécessaire.
 
@@ -12,5 +14,3 @@ Dans `assets/js/projects.js`, dupliquer un objet du tableau `projects` et sépar
 - Les couleurs, les polices et les règles mobiles sont dans `assets/css/portfolio.css`.
 - `assets/js/portfolio.js` gère les préférences et la liste des projets.
 - `assets/js/snake.js` dessine le serpent. Un clic, un toucher ou la touche Entrée sur le jeu permet de le nourrir.
-
-Avant mise en ligne, vérifier le CV, le lien de contact et l’URL de déploiement dans `sitemap.xml`.
